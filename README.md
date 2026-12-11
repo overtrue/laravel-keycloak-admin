@@ -1,5 +1,8 @@
 # Keycloak Admin API Client for Laravel
 
+> [!WARNING]
+> **This project is no longer maintained.** Maintaining compatibility with Keycloak's upstream APIs has become too time-consuming, so I have decided to stop using Keycloak and discontinue maintenance of this package. Existing releases remain available, but no further updates, bug fixes, or security patches are planned. Thank you to everyone who has used or contributed to this project.
+
 Package which adds some wrappers for Laravel on top of the [fschmtt/keycloak-rest-api-client-php](fschmtt/keycloak-rest-api-client-php)
 library.
 
